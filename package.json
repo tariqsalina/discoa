@@ -1,0 +1,19 @@
+{
+  "name": "bot-verifie",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js",
+    "config-ui": "node config-server.js",
+    "start-all": "node run-both.js",
+    "vercel-build": "echo \"no build needed\""
+  },
+  "dependencies": {
+    "cloudinary": "^1.41.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

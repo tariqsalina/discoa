@@ -1,0 +1,91 @@
+{
+  "joins": 5,
+  "leaves": 2,
+  "verifications": 4,
+  "logs": [
+    {
+      "ts": "2025-12-29T23:51:54.215Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:52:09.906Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:52:24.862Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:52:39.935Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:52:50.338Z",
+      "message": "Join: youssef_hrdd (1431694956157730836)"
+    },
+    {
+      "ts": "2025-12-29T23:53:50.860Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:53:51.467Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:53:52.649Z",
+      "message": "Sent verification thread to youssef_hrdd (1431694956157730836) in guild 1444409401539690671"
+    },
+    {
+      "ts": "2025-12-29T23:53:54.740Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:54:09.924Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:54:24.907Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:54:40.390Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:54:54.933Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-725\" -> \"mem: 725\" (members: 725)"
+    },
+    {
+      "ts": "2025-12-29T23:55:05.508Z",
+      "message": "Leave: youssef_hrdd (1431694956157730836)"
+    },
+    {
+      "ts": "2025-12-29T23:55:06.442Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:55:09.760Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:55:28.853Z",
+      "message": "Member count updated in guild 1444409401539690671, channel 1444809529530253436: \"mem-724\" -> \"mem: 724\" (members: 724)"
+    },
+    {
+      "ts": "2025-12-29T23:55:38.425Z",
+      "message": "Join: youssef_hrdd (1431694956157730836)"
+    },
+    {
+      "ts": "2025-12-29T23:58:22.648Z",
+      "message": "Join: youssef_hrdd (1431694956157730836)"
+    },
+    {
+      "ts": "2025-12-29T23:58:23.837Z",
+      "message": "Sent verification thread to youssef_hrdd (1431694956157730836) in guild 1444409401539690671"
+    },
+    {
+      "ts": "2025-12-29T23:59:13.809Z",
+      "message": "Leave: youssef_hrdd (1431694956157730836)"
+    }
+  ]
+}

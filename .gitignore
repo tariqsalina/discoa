@@ -1,0 +1,4 @@
+node_modules
+.env
+*.log
+metrics.json

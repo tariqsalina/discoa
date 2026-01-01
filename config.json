@@ -1,0 +1,7 @@
+{
+  "embedTitle": "Hey there! Welcome to {{GUILD_NAME}}.",
+  "embedDescription": "We're thrilled to have you join our community.\r\n\r\nAt {{GUILD_NAME}}, we like to keep things safe and smooth. That's why we've got this bot here to help you verify your Discord account seamlessly.\r\n\r\nTo begin verifying and gain access to exclusive roles and the community, just hit that button below.\r\n\r\nBy verifying, you agree to our Terms Of Use and Privacy Policy. This bot will not message you first or ask for your seed phrase. Your security is our top priority.\r\n\r\nClick the button below to verify your account and access the server, where you can join our giveaway up to 10,000$.",
+  "footerText": "Proudly powered by HeyMint Labs",
+  "mainImage": "https://res.cloudinary.com/dziwz75h6/image/upload/v1767047453/bot-config/isgrj1ximzfzi1crhbwt.png",
+  "footerImage": "https://res.cloudinary.com/dziwz75h6/image/upload/v1767047462/bot-config/h8ke3ayed8wfqeili7io.png"
+}
